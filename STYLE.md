@@ -57,7 +57,7 @@ References: a `**Reference:**` list with link references at the bottom.
 Build all figures of a post:
 
 ```
-uv run --with cairosvg python tools/build_figures.py learnings/<folder>
+uv run --with cairosvg python tools/diagrams/build_figures.py learnings/<folder>
 ```
 
 It runs each `diagrams/*.py` (with `tools/diagrams/svglib.py` on the path), writes the SVG, and
