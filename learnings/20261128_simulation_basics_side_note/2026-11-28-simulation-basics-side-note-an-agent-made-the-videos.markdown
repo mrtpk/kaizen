@@ -6,7 +6,7 @@ categories: simulation
 mathjax: true
 ---
 
-Can a coding agent make 28 narrated explainer videos from 28 Python scripts? It did: the videos in [part 1][part1], [part 2][part2] and [part 3][part3] of this series are its work. It also failed at one job: a vertical version for Reels and Shorts. This note is a short side step about what held, what failed, and what I would tell the agent at the start next time.
+Can a coding agent make 28 narrated explainer videos from 28 Python scripts? It did: the videos in [part 1][part1], [part 2][part2] and [part 3][part3] of this series are its work. It also failed at one job: a vertical version for Reels and Shorts. And the video kit as a whole was an experiment: it did not pass my own quality gate, and I will rework it in a later round. This note is a short side step about what held, what failed, and what I would tell the agent at the start next time.
 
 The agent was Claude Code (CLI) with Opus 5.5. It wrote the narration scripts, the video kit, every scene and every check, and ran the voice, render and sound jobs. I set the goals and the rules, approved the scripts before any voice was generated, and judged the results. The kit and the session record are not public; the facts about the process in this note come from the agent's own written record, and the facts about the videos come from a script that measures the published files.
 
