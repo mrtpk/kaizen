@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="806" viewBox="0 0 1100 806">
+<defs></defs>
+<rect width="1100" height="806" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">The head edit adds eels on every base</text>
+<text x="30.0" y="68.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Weight-Space Programming  ·  the eel detector, round 2  ·  protected closed-form edit of the NMS-free head</text>
+<text x="30.0" y="88.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">d = (Cov_N + λI)^-1 (μ_P − μ_N)  ·  w += βd  ·  b −= βd·μ_N  ·  stride 8 then stride 16</text>
+<rect x="20.0" y="120.0" width="1060.0" height="330.0" rx="14" fill="#fafafa" fill-opacity="1.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="46.0" cy="146.0" r="13" fill="#111827"/>
+<text x="46.0" y="150.9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle" xml:space="preserve" style="white-space:pre">1</text>
+<text x="68.0" y="151.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">How many eels does the edit add at conf 0.25 on set A?</text>
+<text x="68.0" y="170.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+7 to +13 on 7 bases, with the false-alarm count unchanged.</text>
+<text x="228.0" y="209.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base N300_100_0.5</text>
+<rect x="240.0" y="194.0" width="288.8" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="209.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+11  (false alarms 1 -&gt; 1)  B-new +13</text>
+<text x="228.0" y="243.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base L300_50_0.5</text>
+<rect x="240.0" y="228.0" width="236.2" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="243.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+9  (false alarms 1 -&gt; 1)  B-new +8</text>
+<text x="228.0" y="277.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base Blend600</text>
+<rect x="240.0" y="262.0" width="262.5" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="277.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+10  (false alarms 1 -&gt; 1)</text>
+<text x="228.0" y="311.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base fw1s16_1</text>
+<rect x="240.0" y="296.0" width="341.2" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="311.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+13  (false alarms 1 -&gt; 1)</text>
+<text x="228.0" y="345.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base N300_150_0.5</text>
+<rect x="240.0" y="330.0" width="341.2" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="345.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+13  (false alarms 1 -&gt; 1)</text>
+<text x="228.0" y="379.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base L300_100_0.25</text>
+<rect x="240.0" y="364.0" width="183.8" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="379.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+7  (false alarms 1 -&gt; 1)</text>
+<text x="228.0" y="413.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">base N300_50_0.25</text>
+<rect x="240.0" y="398.0" width="236.2" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="676.0" y="413.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+9  (false alarms 1 -&gt; 1)</text>
+<rect x="20.0" y="470.0" width="1060.0" height="230.0" rx="14" fill="#fafafa" fill-opacity="1.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="46.0" cy="496.0" r="13" fill="#111827"/>
+<text x="46.0" y="500.9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle" xml:space="preserve" style="white-space:pre">2</text>
+<text x="68.0" y="501.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">Stride 8, δ 2: how much does the edit lift background anchors?</text>
+<text x="68.0" y="520.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">On average 0, by design. But the top 0.01 % gain 3.13, more than the small eels&#x27; 2.00.</text>
+<text x="288.0" y="559.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">small eels, mean</text>
+<rect x="300.0" y="544.0" width="174.5" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="796.0" y="559.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+2.00</text>
+<text x="288.0" y="591.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">background, 99.9th percentile</text>
+<rect x="300.0" y="576.0" width="166.1" height="22.0" rx="3" fill="#db2777" fill-opacity="1.0" stroke="none"/>
+<text x="796.0" y="591.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+1.90</text>
+<text x="288.0" y="623.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">background, 99.99th percentile</text>
+<rect x="300.0" y="608.0" width="273.0" height="22.0" rx="3" fill="#db2777" fill-opacity="1.0" stroke="none"/>
+<text x="796.0" y="623.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+3.13</text>
+<text x="288.0" y="655.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">background, max</text>
+<rect x="300.0" y="640.0" width="433.5" height="22.0" rx="3" fill="#db2777" fill-opacity="1.0" stroke="none"/>
+<text x="796.0" y="655.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">+4.97</text>
+<text x="30.0" y="731.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">Legend</text>
+<rect x="97.3" y="720.0" width="14.0" height="14.0" rx="3" fill="#eff6ff" fill-opacity="1.0" stroke="#2563eb" stroke-width="1.4"/>
+<text x="118.3" y="731.5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">small eels</text>
+<rect x="200.7" y="720.0" width="14.0" height="14.0" rx="3" fill="#fdf2f8" fill-opacity="1.0" stroke="#db2777" stroke-width="1.4"/>
+<text x="221.7" y="731.5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">background anchors</text>
+<text x="30.0" y="760.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Panel 1: deployed mode, eels found of 445. Panel 2: logit gains on the training anchors the edit was fit on.</text>
+<text x="30.0" y="778.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">P: anchors inside small eels (long side ≤ 80 px). N: anchors of eel-erased empty frames plus a 5 % sample.</text>
+</svg>

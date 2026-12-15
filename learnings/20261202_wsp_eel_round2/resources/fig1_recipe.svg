@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="731" viewBox="0 0 1100 731">
+<defs></defs>
+<rect width="1100" height="731" fill="#ffffff"/>
+<text x="30.0" y="42.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">A blend gives the largest step; the head edit gives the last</text>
+<text x="30.0" y="68.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Weight-Space Programming  ·  the eel detector, round 2  ·  set B-new: 10,970 frames no model was chosen on</text>
+<text x="30.0" y="88.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">deployed mode (predict(), NMS-free head)  ·  eels found of 586  ·  conf 0.25  ·  sequential steps, not an ablation</text>
+<rect x="20.0" y="120.0" width="1060.0" height="255.0" rx="14" fill="#fafafa" fill-opacity="1.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="46.0" cy="146.0" r="13" fill="#111827"/>
+<text x="46.0" y="150.9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle" xml:space="preserve" style="white-space:pre">1</text>
+<text x="68.0" y="151.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">What does each step add at conf 0.25?</text>
+<text x="68.0" y="170.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Step 3 +25, step 4 -6, step 5 +13. Every model has 1 false-alarm frame.</text>
+<text x="358.0" y="211.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">production</text>
+<rect x="370.0" y="196.0" width="234.7" height="22.0" rx="3" fill="#9ca3af" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="211.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">494 / 1</text>
+<text x="358.0" y="245.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">1-2  task vector + stride-8 bias</text>
+<rect x="370.0" y="230.0" width="2.0" height="22.0" rx="3" fill="#6b7280" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="245.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">no detections (set A)</text>
+<text x="358.0" y="279.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">3  fine-tune, blend back at 0.5</text>
+<rect x="370.0" y="264.0" width="368.0" height="22.0" rx="3" fill="#7c3aed" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="279.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">519 / 1</text>
+<text x="358.0" y="313.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">4  300 epochs, epoch 100, blend 0.5</text>
+<rect x="370.0" y="298.0" width="336.0" height="22.0" rx="3" fill="#7c3aed" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="313.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">513 / 1</text>
+<text x="358.0" y="347.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">5  head edit, stride 8 and 16</text>
+<rect x="370.0" y="332.0" width="405.3" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="347.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">526 / 1</text>
+<rect x="20.0" y="395.0" width="1060.0" height="230.0" rx="14" fill="#fafafa" fill-opacity="1.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="46.0" cy="421.0" r="13" fill="#111827"/>
+<text x="46.0" y="425.9" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" font-weight="bold" text-anchor="middle" xml:space="preserve" style="white-space:pre">2</text>
+<text x="68.0" y="426.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">Does the gain hold at every threshold?</text>
+<text x="68.0" y="445.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Yes: +18, +22 and +32 eels, with the same single false-alarm frame.</text>
+<text x="358.0" y="480.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">production @0.05</text>
+<rect x="370.0" y="465.0" width="318.5" height="22.0" rx="3" fill="#9ca3af" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="480.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">523 / 1</text>
+<text x="358.0" y="505.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">final model @0.05</text>
+<rect x="370.0" y="490.0" width="397.1" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="505.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">541 / 1</text>
+<text x="358.0" y="530.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">production @0.10</text>
+<rect x="370.0" y="515.0" width="288.0" height="22.0" rx="3" fill="#9ca3af" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="530.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">516 / 1</text>
+<text x="358.0" y="555.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">final model @0.10</text>
+<rect x="370.0" y="540.0" width="384.0" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="555.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">538 / 1</text>
+<text x="358.0" y="580.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">production @0.25</text>
+<rect x="370.0" y="565.0" width="192.0" height="22.0" rx="3" fill="#9ca3af" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="580.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">494 / 1</text>
+<text x="358.0" y="605.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="end" xml:space="preserve" style="white-space:pre">final model @0.25</text>
+<rect x="370.0" y="590.0" width="331.6" height="22.0" rx="3" fill="#2563eb" fill-opacity="1.0" stroke="none"/>
+<text x="866.0" y="605.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">526 / 1</text>
+<text x="30.0" y="656.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#111827" font-weight="bold" text-anchor="start" xml:space="preserve" style="white-space:pre">Legend</text>
+<rect x="97.3" y="645.0" width="14.0" height="14.0" rx="3" fill="#eff6ff" fill-opacity="1.0" stroke="#2563eb" stroke-width="1.4"/>
+<text x="118.3" y="656.5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">final model</text>
+<rect x="207.1" y="645.0" width="14.0" height="14.0" rx="3" fill="#f5f3ff" fill-opacity="1.0" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="228.1" y="656.5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">intermediate step</text>
+<rect x="357.8" y="645.0" width="14.0" height="14.0" rx="3" fill="#e5e7eb" fill-opacity="1.0" stroke="#9ca3af" stroke-width="1.4"/>
+<text x="378.8" y="656.5" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#111827" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">production</text>
+<text x="30.0" y="685.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Bars start at 450 eels. Text: eels found / empty frames with a false alarm (of 10,384).</text>
+<text x="30.0" y="703.0" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#6b7280" font-weight="normal" text-anchor="start" xml:space="preserve" style="white-space:pre">Steps 1-2 were not scored on set B-new; on set A their NMS-free head gives no detection at any threshold.</text>
+</svg>
