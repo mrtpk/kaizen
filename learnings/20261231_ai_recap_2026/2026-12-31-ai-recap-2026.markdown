@@ -1,20 +1,20 @@
 ---
 layout: post
-title: "AI in 2026: It Went Feral"
+title: "AI Recap 2026: It Went Feral"
 date: 2026-12-31 00:00:00 +0530
 categories: generative-ai agents
 permalink: /ai-recap-2026/
-youtube_id: ""
+youtube_id: "O4ns1wScGzo"
 ---
 
 If there were 17 guests, why are there 18 sandwiches?
 
 I tried to fit a year of AI news into the last 40 minutes of a Friday at work. You give Claude a folder full of receipts. By the time you can go home, you're managing three agents and trying to work out who ordered the extra sandwich.
 
-[Explore the illustrated timeline of 85 stories](/ai-recap-2026/timeline/) · [Read the transcript](#transcript)
+[Watch on YouTube](https://youtu.be/{{ page.youtube_id }}) · [Explore the illustrated timeline of 85 stories](/ai-recap-2026/timeline/) · [Read the transcript](#transcript)
 
 {% if page.youtube_id != "" %}
-<iframe width="560" height="315" style="width:100%;height:auto;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id | escape }}" title="AI in 2026: It Went Feral" loading="lazy" allowfullscreen></iframe>
+<iframe width="560" height="315" style="width:100%;height:auto;aspect-ratio:16/9;border:0" src="https://www.youtube-nocookie.com/embed/{{ page.youtube_id | escape }}" title="AI Recap 2026: It Went Feral" loading="lazy" allowfullscreen></iframe>
 {% endif %}
 
 I made the office up. If you're wondering about the robot half-marathon, the agents who built a message board twice, or the wedding, open the timeline and follow the sources on each card. You can search by keyword or jump straight to a month.
